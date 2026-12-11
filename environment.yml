@@ -1,8 +1,10 @@
-name: base
+name: deal-or-no-deal-analysis
 channels:
   - conda-forge
 dependencies:
-- numpy
-- seaborn
-- ipywidgets
-- scipy
+  - python>=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - jupyterlab
